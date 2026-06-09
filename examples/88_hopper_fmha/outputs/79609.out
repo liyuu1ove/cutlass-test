@@ -1,0 +1,9 @@
+/mnt/nfs/packages/x86_64/cuda/cuda-12.8/bin/nvcc -std=c++17 -O3 --use_fast_math --expt-relaxed-constexpr -lineinfo -arch=sm_80 -I../../include -I../../tools/util/include -I. -o fmha_reference_bench fmha_reference_bench.cu
+./fmha_reference_bench --b=16 --h=16 --q=1024 --k=1024 --d=128 --iterations=50 --warmup=5
+fmha benchmark
+  mask        : no
+  shape       : B=16, H=16, Q=1024, K=1024, D=128
+  iterations  : 50 (warmup=5)
+  runtime_ms  : 254.3436
+  tflops      : 0.5404
+  gb_per_s    : 1.0595

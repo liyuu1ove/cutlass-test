@@ -1,0 +1,8 @@
+./fmha_reference_bench --b=16 --h=16 --q=1024 --k=1024 --d=128 --iterations=50 --warmup=5
+fmha_reference benchmark
+  mask        : no
+  shape       : B=16, H=16, Q=1024, K=1024, D=128
+  iterations  : 50 (warmup=5)
+  runtime_ms  : 199.6186
+  tflops      : 0.6885
+  gb_per_s    : 1.3500
